@@ -1,0 +1,38 @@
+{
+  "cta": {
+    "title": "Seu caderno não precisa ficar em branco.",
+    "titleAccent": "Comece pelo próximo traço.",
+    "text": "Escolha um guia, separe quinze minutos e transforme leitura em prática."
+  },
+  "about": "O Guia do Ilustrador publica tutoriais, referências e conversas sobre desenho, arte digital, anime, materiais e carreira criativa.",
+  "social": [
+    { "label": "Instagram", "href": "https://www.instagram.com/", "icon": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>" },
+    { "label": "YouTube", "href": "https://www.youtube.com/", "icon": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M22 12s0-4-1-6c-.5-1-1.5-1.5-2.5-1.7C16.7 4 12 4 12 4s-4.7 0-6.5.3C4.5 4.5 3.5 5 3 6c-1 2-1 6-1 6s0 4 1 6c.5 1 1.5 1.5 2.5 1.7C7.3 20 12 20s4.7 0 6.5-.3C19.5 19.5 20.5 19 21 18c1-2 1-6 1-6Z\"/><path d=\"m10 9 5 3-5 3V9Z\"/></svg>" }
+  ],
+  "columns": [
+    {
+      "heading": "Aprenda",
+      "links": [
+        { "href": "/fundamentos/", "label": "Fundamentos" },
+        { "href": "/tecnicas/", "label": "Técnicas" },
+        { "href": "/materiais/", "label": "Materiais" },
+        { "href": "/arte-digital/", "label": "Arte digital" },
+        { "href": "/anime/", "label": "Anime" },
+        { "href": "/carreira/", "label": "Carreira" }
+      ]
+    },
+    {
+      "heading": "O projeto",
+      "links": [
+        { "href": "/sobre/", "label": "Sobre" },
+        { "href": "/contato/", "label": "Contato" },
+        { "href": "/politica-editorial/", "label": "Política editorial" },
+        { "href": "/correcoes-e-retratacoes/", "label": "Correções" },
+        { "href": "/privacidade/", "label": "Privacidade" },
+        { "href": "/termos/", "label": "Termos de uso" }
+      ]
+    }
+  ],
+  "copyright": "© {year} Guia do Ilustrador. Todos os direitos reservados.",
+  "disclaimer": "Conteúdo educacional sobre arte e ilustração. Imagens, processos e recomendações respeitam a autoria de seus criadores."
+}

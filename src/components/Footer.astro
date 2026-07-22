@@ -1,0 +1,90 @@
+---
+import { readData } from '../lib/readData';
+import { withInternalTrailingSlash } from '../lib/urls';
+
+const site = readData('siteConfig.json') || {};
+const footer = readData('footer.json') || {};
+const authors = readData<any[]>('authors.json', []);
+const author = authors[0] || { name: 'Luiza Azevedo', avatar: '/images/guia-do-ilustrador/luiza-azevedo.png' };
+const currentYear = new Date().getFullYear();
+const social = footer.social || [];
+const columns = footer.columns || [];
+const footerLogo = site.footerLogo || site.logo || '';
+const copyright = (footer.copyright || `© {year} ${site.name}. Todos os direitos reservados.`).replace('{year}', String(currentYear));
+---
+
+<footer class="footer" id="contato">
+  <div class="footer-cta">
+    <div class="container cta-inner">
+      <div><span>Exercício do dia</span><h2>{footer.cta?.title}<em>{footer.cta?.titleAccent}</em></h2><p>{footer.cta?.text}</p></div>
+      <a href="/blog/" class="btn btn-primary">Escolher um guia <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <div class="footer-main">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="footer-logo" aria-label={site.name || 'Guia do Ilustrador'}>
+          {footerLogo ? <img src={footerLogo} alt={site.name || 'Guia do Ilustrador'} class="footer-logo-image" /> : <strong>Guia do Ilustrador</strong>}
+        </a>
+        <p class="footer-domain">guiadoilustrador.com.br</p>
+        <p class="footer-about">{footer.about}</p>
+        <div class="footer-social">{social.map((item: any) => <a href={item.href} aria-label={item.label} set:html={item.icon} />)}</div>
+      </div>
+
+      <div class="footer-links-field">
+        {columns.map((column: any) => (
+          <nav aria-label={column.heading}>
+            <p class="footer-heading">{column.heading}</p>
+            <ul>{(column.links || []).map((link: any) => <li><a href={withInternalTrailingSlash(link.href)}>{link.label}</a></li>)}</ul>
+          </nav>
+        ))}
+      </div>
+
+      <aside class="footer-editor">
+        <img src={author.avatar} alt={author.name} loading="lazy" />
+        <div><span>Editora e ilustradora</span><strong>{author.name}</strong><a href="/sobre/">Conheça o projeto →</a></div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="footer-bottom"><div class="container"><p>{copyright}</p><p>{footer.disclaimer}</p></div></div>
+</footer>
+
+<style>
+  .footer { background: var(--color-bg-dark); color: #fff; }
+  .footer-cta { background: var(--color-warm); border-block: 2px solid var(--color-text); color: var(--color-text); overflow: hidden; padding: 4.5rem 0; position: relative; }
+  .footer-cta::after { color: rgba(22,71,216,.12); content: '✎'; font-family: var(--font-display); font-size: 18rem; line-height: 1; position: absolute; right: 2rem; top: -4rem; transform: rotate(-12deg); }
+  .cta-inner { align-items: center; display: grid; gap: 3rem; grid-template-columns: 1fr auto; position: relative; z-index: 1; }
+  .cta-inner > div > span { color: var(--color-accent-dark); font-family: var(--font-mono); font-size: .65rem; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
+  .cta-inner h2 { color: var(--color-text); font-size: clamp(2.8rem, 5vw, 5.1rem); font-style: italic; letter-spacing: -.05em; line-height: .9; margin: .6rem 0; max-width: 14ch; }
+  .cta-inner h2 em { color: var(--color-primary); display: block; font-style: italic; }
+  .cta-inner p { color: var(--color-text-secondary); font-size: .87rem; }
+  .cta-inner .btn-primary { box-shadow: 6px 6px 0 var(--color-text); }
+  .footer-main { padding: 4.5rem 0; }
+  .footer-grid { align-items: start; display: grid; gap: 4rem; grid-template-columns: 1.15fr 1fr .82fr; }
+  .footer-logo { display: inline-flex; }
+  .footer-logo-image { height: 64px; max-width: 320px; object-fit: contain; width: auto; }
+  .footer-domain { color: var(--color-warm); font-family: var(--font-mono); font-size: .62rem; margin: 1rem 0; }
+  .footer-about { color: rgba(255,255,255,.6); font-size: .79rem; line-height: 1.75; max-width: 400px; }
+  .footer-social { display: flex; gap: .55rem; margin-top: 1.25rem; }
+  .footer-social a { align-items: center; border: 1px solid rgba(255,255,255,.22); border-radius: 50%; color: #fff; display: flex; height: 40px; justify-content: center; width: 40px; }
+  .footer-social a:hover { background: var(--color-accent); border-color: var(--color-accent); }
+  .footer-links-field { display: grid; gap: 2rem; grid-template-columns: repeat(2, 1fr); }
+  .footer-heading { color: var(--color-warm); font-family: var(--font-mono); font-size: .63rem; font-weight: 600; letter-spacing: .1em; margin-bottom: 1rem; text-transform: uppercase; }
+  .footer-links-field li { margin-bottom: .5rem; }
+  .footer-links-field a { color: rgba(255,255,255,.64); font-size: .76rem; }
+  .footer-links-field a:hover { color: var(--color-warm); }
+  .footer-editor { border: 1px solid rgba(255,255,255,.18); border-top: 5px solid var(--color-accent); display: grid; grid-template-columns: 94px 1fr; overflow: hidden; padding: .7rem; }
+  .footer-editor img { height: 118px; object-fit: cover; object-position: center 28%; width: 94px; }
+  .footer-editor div { padding: .4rem .8rem; }
+  .footer-editor span { color: var(--color-warm); display: block; font-family: var(--font-mono); font-size: .56rem; letter-spacing: .07em; text-transform: uppercase; }
+  .footer-editor strong { display: block; font-family: var(--font-heading); font-size: 1.1rem; font-style: italic; margin: .3rem 0 .75rem; }
+  .footer-editor a { color: rgba(255,255,255,.65); font-size: .6rem; text-transform: uppercase; }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 1.4rem 0; }
+  .footer-bottom .container { align-items: center; display: flex; gap: 2rem; justify-content: space-between; }
+  .footer-bottom p { color: rgba(255,255,255,.4); font-size: .61rem; line-height: 1.5; }
+  .footer-bottom p:last-child { max-width: 560px; text-align: right; }
+  @media (max-width: 980px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-editor { display: none; } }
+  @media (max-width: 700px) { .cta-inner, .footer-grid { grid-template-columns: 1fr; } .footer-links-field { grid-template-columns: 1fr 1fr; } .footer-bottom .container { align-items: flex-start; flex-direction: column; } .footer-bottom p:last-child { text-align: left; } }
+</style>

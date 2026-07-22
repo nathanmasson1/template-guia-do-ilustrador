@@ -1,0 +1,71 @@
+{
+  "trailingSlash": true,
+  "crons": [
+    {
+      "path": "/api/cron/publish-scheduled/",
+      "schedule": "0 20 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/famosos/2019/03/claudia-raia-homenageia-a-mae-morta-na-ultima-semana-voe-para-a-luz/",
+      "destination": "/claudia-raia-homenageia-a-mae-apos-sua-morte-voe-para-a-luz/",
+      "permanent": true
+    },
+    {
+      "source": "/tv/2018/06/globo-proibe-jornalistas-de-falarem-sobre-politica/",
+      "destination": "/globo-proibe-jornalistas-de-comentarem-sobre-politica/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2019/02/marina-ruy-barbosa-ganha-declaracao-do-marido-apos-escandalo-com-jose-loreto/",
+      "destination": "/marina-ruy-barbosa-recebe-declaracao-do-marido-apos-polemica-com-jose-loreto/",
+      "permanent": true
+    },
+    {
+      "source": "/novelas/2019/10/joao-guilherme-avila-revela-se-continua-em-as-aventuras-de-poliana-do-sbt/",
+      "destination": "/joao-guilherme-avila-revela-se-continua-em-as-aventuras-de-poliana/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/06/com-seios-que-pesam-2-kg-barbie-de-berlim-ja-gastou-mais-de-r-200-mil-em-plasticas/",
+      "destination": "/barbie-de-berlim-ja-investiu-mais-de-r-200-mil-em-cirurgias-plasticas/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/07/neymar-organiza-festao-de-aniversario-para-bruna-marquezine/",
+      "destination": "/neymar-organiza-festa-de-aniversario-para-bruna-marquezine/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/12/roberto-carlos-e-um-avo-babao-conta-dudu-braga/amp/",
+      "destination": "/roberto-carlos-e-um-avo-dedicado-revela-dudu-braga/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/06/luisa-sonza-mulher-de-whindersson-nunes-e-criticada-apos-atuacao-em-serie-de-humor/",
+      "destination": "/luisa-sonza-e-criticada-apos-atuacao-em-serie-de-humor/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/07/vogue-italia-celebra-aniversario-de-60-anos-de-madonna/",
+      "destination": "/vogue-italia-celebra-os-60-anos-de-madonna-com-edicao-especial/",
+      "permanent": true
+    },
+    {
+      "source": "/novelas/2019/08/violencia-domestica-ganha-destaque-em-bom-sucesso/",
+      "destination": "/violencia-domestica-ganha-destaque-na-novela-bom-sucesso/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2019/01/confira-lista-dos-influencers-digitais-mais-poderosos-do-brasil/",
+      "destination": "/confira-a-lista-dos-influenciadores-digitais-mais-poderosos-do-brasil/",
+      "permanent": true
+    },
+    {
+      "source": "/famosos/2018/09/ellen-rocche-descarta-rotulo-de-simbolo-sexual-nunca-me-vi-sexy/",
+      "destination": "/ellen-rocche-rejeita-rotulo-de-simbolo-sexual-nunca-me-vi-sexy/",
+      "permanent": true
+    }
+  ]
+}

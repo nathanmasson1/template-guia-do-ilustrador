@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Fundamentos",
+    "slug": "fundamentos",
+    "description": "Forma, gesto, perspectiva, luz e composição para construir uma base sólida no desenho."
+  },
+  {
+    "name": "Técnicas",
+    "slug": "tecnicas",
+    "description": "Exercícios e processos para transformar observação em traço seguro e expressivo."
+  },
+  {
+    "name": "Materiais",
+    "slug": "materiais",
+    "description": "Lápis, tintas, papéis, mesas digitalizadoras e escolhas que fazem sentido para cada processo."
+  },
+  {
+    "name": "Arte digital",
+    "slug": "arte-digital",
+    "description": "Fluxos de trabalho, pincéis, cor e acabamento para quem desenha na tela."
+  },
+  {
+    "name": "Anime",
+    "slug": "anime",
+    "description": "Personagem, narrativa visual e cor com inspiração na linguagem dos animes e mangás."
+  },
+  {
+    "name": "Carreira",
+    "slug": "carreira",
+    "description": "Portfólio, orçamento, clientes e caminhos possíveis para viver de ilustração."
+  }
+]

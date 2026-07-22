@@ -1,0 +1,66 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  pubDate: Date;
+  image?: string;
+  imageAlt?: string;
+  category: string;
+  slug: string;
+  rating?: number;
+  badge?: string;
+  priceRange?: string;
+}
+
+const { title, description, pubDate, image, imageAlt, category, slug } = Astro.props;
+const categoryLabels: Record<string, string> = {
+  fundamentos: 'Fundamentos', tecnicas: 'Técnicas', materiais: 'Materiais',
+  'arte-digital': 'Arte digital', anime: 'Anime', carreira: 'Carreira',
+};
+const formattedDate = pubDate.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
+---
+
+<article class:list={['post-card', `category-${category}`, 'animate-on-scroll']}>
+  <a href={`/${slug}/`} class="post-card-link">
+    <div class="post-card-image">
+      {image
+        ? <img src={image} alt={imageAlt || title} loading="lazy" width="900" height="620" />
+        : <div class="post-card-placeholder"><span>GI</span><small>Guia do Ilustrador</small></div>}
+      <span class="post-card-category">{categoryLabels[category] || category}</span>
+      <span class="post-card-number" aria-hidden="true">✎</span>
+    </div>
+    <div class="post-card-body">
+      <time datetime={pubDate.toISOString()}>{formattedDate}</time>
+      <h3>{title}</h3>
+      <p>{description}</p>
+      <div class="post-card-footer"><span>Abrir o caderno</span><b aria-hidden="true">→</b></div>
+    </div>
+  </a>
+</article>
+
+<style>
+  .post-card { --category-color: var(--color-primary); background: var(--color-bg-pure); border: 1px solid var(--color-text); height: 100%; transition: transform var(--transition-base), box-shadow var(--transition-base); }
+  .post-card:hover { box-shadow: 8px 8px 0 var(--category-color); transform: translate(-3px, -3px); }
+  .post-card-link { color: inherit; display: flex; flex-direction: column; height: 100%; }
+  .post-card-link:hover { color: inherit; }
+  .post-card-image { aspect-ratio: 16 / 10; background: var(--category-color); border-bottom: 1px solid var(--color-text); overflow: hidden; position: relative; }
+  .post-card-image img { filter: saturate(.92); height: 100%; object-fit: cover; transition: transform 700ms var(--ease-out-expo); width: 100%; }
+  .post-card:hover img { transform: scale(1.04); }
+  .post-card-placeholder { align-items: center; color: #fff; display: flex; flex-direction: column; height: 100%; justify-content: center; }
+  .post-card-placeholder span { font-family: var(--font-display); font-size: 4.5rem; font-style: italic; line-height: 1; }
+  .post-card-placeholder small { font-family: var(--font-mono); font-size: .6rem; letter-spacing: .1em; text-transform: uppercase; }
+  .post-card-category { background: var(--color-bg-pure); border: 1px solid var(--color-text); bottom: .8rem; color: var(--category-color); font-family: var(--font-mono); font-size: .61rem; font-weight: 600; left: .8rem; letter-spacing: .08em; padding: .42rem .64rem; position: absolute; text-transform: uppercase; }
+  .post-card-number { align-items: center; background: var(--color-warm); border: 1px solid var(--color-text); border-radius: 50%; color: var(--color-text); display: flex; font-family: var(--font-heading); font-size: 1.15rem; height: 40px; justify-content: center; position: absolute; right: .8rem; top: .8rem; transform: rotate(8deg); width: 40px; }
+  .post-card-body { display: flex; flex: 1; flex-direction: column; padding: 1.35rem 1.4rem 1.5rem; }
+  .post-card time { color: var(--color-text-faint); font-family: var(--font-mono); font-size: .6rem; text-transform: uppercase; }
+  .post-card h3 { font-size: 1.65rem; font-style: italic; line-height: 1.08; margin: .7rem 0; }
+  .post-card-body > p { color: var(--color-text-muted); display: -webkit-box; font-size: .82rem; line-height: 1.62; margin-bottom: 1.15rem; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+  .post-card-footer { align-items: center; border-top: 1px dashed var(--color-border); color: var(--category-color); display: flex; font-family: var(--font-mono); font-size: .62rem; font-weight: 600; justify-content: space-between; letter-spacing: .06em; margin-top: auto; padding-top: .9rem; text-transform: uppercase; }
+  .post-card-footer b { font-size: 1rem; }
+  .category-fundamentos { --category-color: #1647d8; }
+  .category-tecnicas { --category-color: #e24a34; }
+  .category-materiais { --category-color: #8c5b19; }
+  .category-arte-digital { --category-color: #5e3fac; }
+  .category-anime { --category-color: #167d77; }
+  .category-carreira { --category-color: #58631d; }
+</style>

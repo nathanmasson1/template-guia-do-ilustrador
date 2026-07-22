@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Sobre o Guia do Ilustrador",
+    "description": "Conheça Luiza Azevedo e a proposta de ensino do Guia do Ilustrador.",
+    "image": "/images/guia-do-ilustrador/luiza-azevedo.png"
+  },
+  "hero": {
+    "label": "Ateliê aberto",
+    "title": "Todo desenho pode ensinar",
+    "titleAccent": "alguma coisa",
+    "paragraphs": [
+      "O Guia do Ilustrador é um espaço brasileiro de aprendizado para quem quer desenhar com mais clareza, curiosidade e autonomia.",
+      "Criado por Luiza Azevedo, o projeto combina fundamentos, exercícios, referências e conversas sobre a vida profissional sem vender atalhos ou um único jeito certo de criar."
+    ],
+    "stats": [
+      { "number": "6", "label": "trilhas de aprendizado" },
+      { "number": "100%", "label": "foco no processo" },
+      { "number": "Sempre", "label": "um caderno por perto" }
+    ]
+  },
+  "mission": {
+    "label": "Nosso jeito de ensinar",
+    "title": "Clareza para aprender, espaço para experimentar",
+    "subtitle": "A técnica organiza o caminho; a sua sensibilidade decide para onde ele vai.",
+    "items": [
+      { "number": "01", "title": "Explicar", "text": "Quebramos conceitos complexos em decisões visuais simples, sem esconder as etapas difíceis." },
+      { "number": "02", "title": "Exercitar", "text": "Todo guia propõe uma prática possível, com objetivo claro e espaço para repetir." },
+      { "number": "03", "title": "Referenciar", "text": "Ampliamos o repertório sem transformar influência em cópia ou impor um estilo único." },
+      { "number": "04", "title": "Profissionalizar", "text": "Falamos sobre portfólio, orçamento e rotina com transparência e respeito ao trabalho criativo." }
+    ]
+  },
+  "values": [
+    { "title": "Processo visível", "text": "Rascunhos, tentativas e correções fazem parte do aprendizado e merecem aparecer." },
+    { "title": "Referência com crédito", "text": "Valorizamos autoria, contexto e o uso responsável de imagens e obras de outros artistas." },
+    { "title": "Evolução possível", "text": "Consistência vence pressa. Incentivamos metas reais e comparação apenas com o próprio caminho." }
+  ],
+  "cta": {
+    "title": "Quer sugerir um tema ou mostrar seu portfólio?",
+    "text": "Envie sua dúvida, um processo interessante ou um projeto autoral que possa inspirar a comunidade.",
+    "ctaPrimary": { "text": "Entrar em contato", "href": "/contato/" },
+    "ctaSecondary": { "text": "Explorar os guias", "href": "/blog/" }
+  }
+}

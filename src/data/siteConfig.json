@@ -1,0 +1,46 @@
+{
+  "name": "Guia do Ilustrador",
+  "description": "Referências práticas sobre desenho, ilustração, arte digital, materiais, anime e carreira criativa.",
+  "url": "https://www.guiadoilustrador.com.br/",
+  "author": "Luiza Azevedo",
+  "language": "pt-BR",
+  "logo": "/images/guia-do-ilustrador/logo-guia-do-ilustrador.svg",
+  "footerLogo": "/images/guia-do-ilustrador/logo-guia-do-ilustrador-light.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "GI",
+  "ctaText": "Envie seu portfólio",
+  "ctaHref": "/contato/",
+  "theme": {
+    "primary": "#1647D8",
+    "accent": "#F15A43",
+    "font": "playfair",
+    "dark": "#18211A"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@guiadoilustrador.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Redação Guia do Ilustrador"
+  },
+  "legal": {
+    "terms_last_updated": "22 de julho de 2026",
+    "privacy_last_updated": "22 de julho de 2026"
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": { "openaiKey": "" },
+  "footer": {
+    "copyright": "© 2026 Guia do Ilustrador",
+    "description": "Desenho se aprende desenhando — e compartilhando o processo."
+  },
+  "seo": {
+    "title": "Guia do Ilustrador",
+    "description": "Tutoriais de desenho, técnicas de ilustração, arte digital, materiais, anime e carreira para artistas em todos os níveis."
+  }
+}

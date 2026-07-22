@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Guia do Ilustrador">
+  <rect width="56" height="56" x="4" y="4" rx="16" fill="#1647D8" transform="rotate(-3 32 32)"/>
+  <path fill="#F8F2E8" d="M32 12c9 5 14 13 15 24L32 52 17 36c1-11 6-19 15-24Zm0 11-4 15 4 4 4-4-4-15Z"/>
+  <circle cx="32" cy="37" r="2.5" fill="#F15A43"/>
+  <path stroke="#F3C84B" stroke-linecap="round" stroke-width="3" d="M12 52 52 12"/>
+</svg>

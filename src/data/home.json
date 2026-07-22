@@ -1,0 +1,48 @@
+{
+  "hero": {
+    "badge": "Seu próximo traço começa aqui",
+    "title": "Desenhe com intenção.",
+    "subtitle": "Técnica sem mistério, referências honestas e exercícios para você encontrar um traço cada vez mais seu.",
+    "ctaPrimary": { "text": "Aprender a desenhar mãos", "href": "/como-desenhar-maos-sem-travar/" },
+    "ctaSecondary": { "text": "Abrir todos os guias", "href": "/blog/" },
+    "image": "/images/guia-do-ilustrador/como-desenhar-maos.png",
+    "imageAlt": "Caderno com estudos de mãos desenhadas a lápis e tinta azul",
+    "category": "Técnicas",
+    "headline": "Como desenhar mãos sem travar: um método em 5 etapas",
+    "stats": [
+      { "number": "2 guias", "label": "práticos e detalhados para começar" },
+      { "number": "6 trilhas", "label": "do fundamento à carreira" },
+      { "number": "1 processo", "label": "por vez, sem pular etapas" }
+    ],
+    "featured": [
+      { "tag": "Técnicas", "title": "Construa mãos com blocos simples antes de pensar nos detalhes", "href": "/como-desenhar-maos-sem-travar/" },
+      { "tag": "Anime", "title": "Use cor e luz para dar personalidade a personagens de anime", "href": "/como-escolher-cores-para-personagens-de-anime/" },
+      { "tag": "Ateliê aberto", "title": "Conheça Luiza Azevedo e o propósito do Guia do Ilustrador", "href": "/sobre/" }
+    ]
+  },
+  "socialProof": {},
+  "postsGrid": {
+    "label": "No caderno",
+    "title": "Guias para colocar em prática",
+    "subtitle": "Conteúdo feito para sair da tela e entrar no seu processo: leia, abra o caderno e experimente.",
+    "limit": 6,
+    "ctaText": "Ver todos os guias",
+    "ctaHref": "/blog/"
+  },
+  "about": {
+    "label": "Quem desenha o guia",
+    "title": "Menos fórmula pronta,",
+    "titleAccent": "mais processo real",
+    "text1": "O Guia do Ilustrador nasceu do caderno de Luiza Azevedo, ilustradora e educadora que acredita em fundamentos claros, prática possível e repertório diverso.",
+    "text2": "Cada texto parte de uma dificuldade comum de quem desenha e termina com uma ação concreta. Aqui, erro não é fracasso: é informação para o próximo traço.",
+    "imagePrimary": "/images/guia-do-ilustrador/luiza-azevedo.png",
+    "imageSecondary": "/images/guia-do-ilustrador/cores-anime.png",
+    "ctaPrimary": { "text": "Conheça o projeto", "href": "/sobre/" },
+    "ctaSecondary": { "text": "Fale com a Luiza", "href": "/contato/" },
+    "features": [
+      { "number": "01", "title": "Fundamento", "description": "Explicações visuais para você entender o motivo antes de repetir o movimento." },
+      { "number": "02", "title": "Prática", "description": "Exercícios curtos e progressivos que cabem na rotina e mostram evolução." },
+      { "number": "03", "title": "Autoria", "description": "Referências servem como ponto de partida — o objetivo é fortalecer a sua voz." }
+    ]
+  }
+}

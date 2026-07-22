@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "label": "Início", "href": "/", "showCategories": false },
+    { "label": "Fundamentos", "href": "/fundamentos/", "showCategories": false },
+    { "label": "Técnicas", "href": "/tecnicas/", "showCategories": false },
+    { "label": "Materiais", "href": "/materiais/", "showCategories": false },
+    { "label": "Arte digital", "href": "/arte-digital/", "showCategories": false },
+    { "label": "Anime", "href": "/anime/", "showCategories": false },
+    { "label": "Carreira", "href": "/carreira/", "showCategories": false },
+    { "label": "Sobre", "href": "/sobre/", "showCategories": false }
+  ]
+}

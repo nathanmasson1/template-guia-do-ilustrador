@@ -1,0 +1,51 @@
+---
+import categoriesRaw from '../data/categories.json';
+
+const categories = categoriesRaw as Array<{ name: string; slug: string; description: string }>;
+const marks: Record<string, string> = {
+  fundamentos: '○', tecnicas: '✎', materiais: '▰', 'arte-digital': '⌘', anime: '☆', carreira: '↗'
+};
+---
+
+<section class="trilhas section">
+  <div class="container">
+    <div class="trilhas-heading animate-on-scroll">
+      <div><span class="section-label">Escolha uma trilha</span><h2>Um ateliê inteiro<br /><em>para explorar.</em></h2></div>
+      <p>Comece pelo fundamento que está faltando, teste uma técnica nova ou organize o próximo passo da sua carreira. Cada trilha foi pensada para virar prática.</p>
+    </div>
+
+    <div class="trilhas-grid stagger-children animate-on-scroll">
+      {categories.map((category, index) => (
+        <a href={`/${category.slug}/`} class:list={['trilha-card', `tone-${(index % 3) + 1}`]}>
+          <div class="trilha-top"><span>{String(index + 1).padStart(2, '0')}</span><b aria-hidden="true">{marks[category.slug] || '✦'}</b></div>
+          <h3>{category.name}</h3>
+          <p>{category.description}</p>
+          <span class="trilha-arrow">Explorar trilha →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .trilhas { background: var(--color-bg); overflow: hidden; }
+  .trilhas::before { color: var(--color-primary); content: '✎'; font-family: var(--font-display); font-size: 30vw; line-height: .7; opacity: .045; position: absolute; right: -2vw; top: 5rem; transform: rotate(-12deg); }
+  .trilhas .container { position: relative; }
+  .trilhas-heading { align-items: end; display: grid; gap: 4rem; grid-template-columns: 1.12fr .88fr; margin-bottom: 3rem; }
+  .trilhas-heading h2 { font-size: clamp(3.2rem, 6vw, 6.2rem); font-style: italic; letter-spacing: -.06em; line-height: .9; }
+  .trilhas-heading h2 em { color: var(--color-accent); font-style: italic; }
+  .trilhas-heading > p { border-left: 3px solid var(--color-warm); color: var(--color-text-muted); line-height: 1.75; padding-left: 1.4rem; }
+  .trilhas-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); }
+  .trilha-card { --card-color: var(--color-primary); background: var(--color-bg-pure); border: 1px solid var(--color-text); color: var(--color-text); display: flex; flex-direction: column; min-height: 290px; padding: 1.5rem; transition: transform var(--transition-base), box-shadow var(--transition-base); }
+  .trilha-card:hover { box-shadow: 8px 8px 0 var(--card-color); color: var(--color-text); transform: translate(-3px, -3px); }
+  .tone-2 { --card-color: var(--color-accent); }
+  .tone-3 { --card-color: #8d7017; }
+  .trilha-top { align-items: start; display: flex; justify-content: space-between; }
+  .trilha-top span { color: var(--color-text-faint); font-family: var(--font-mono); font-size: .62rem; }
+  .trilha-top b { color: var(--card-color); font-family: var(--font-heading); font-size: 3rem; font-style: italic; line-height: 1; }
+  .trilha-card h3 { font-size: 1.8rem; font-style: italic; margin: 1.4rem 0 .6rem; }
+  .trilha-card p { color: var(--color-text-muted); font-size: .78rem; line-height: 1.65; }
+  .trilha-arrow { border-top: 1px dashed var(--color-border); color: var(--card-color); font-family: var(--font-mono); font-size: .6rem; font-weight: 600; letter-spacing: .05em; margin-top: auto; padding-top: 1rem; text-transform: uppercase; }
+  @media (max-width: 900px) { .trilhas-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 700px) { .trilhas-heading { align-items: start; gap: 1.5rem; grid-template-columns: 1fr; } .trilhas-grid { grid-template-columns: 1fr; } .trilha-card { min-height: 245px; } }
+</style>

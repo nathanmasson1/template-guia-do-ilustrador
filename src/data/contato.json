@@ -1,0 +1,58 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Fale com o Guia do Ilustrador, envie dúvidas, sugestões de pauta ou apresente seu portfólio.",
+    "image": "/images/guia-do-ilustrador/luiza-azevedo.png"
+  },
+  "hero": {
+    "label": "Ateliê aberto",
+    "title": "Tem uma dúvida de desenho?",
+    "titleAccent": "Vamos conversar",
+    "subtitle": "Sugestões de guia, dúvidas técnicas, portfólios, cursos e projetos autorais são bem-vindos."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "contato@guiadoilustrador.com.br",
+      "description": "Para dúvidas, sugestões, correções, convites e propostas de parceria."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z\"/></svg>",
+      "title": "Apresente seu trabalho",
+      "detail": "compartilhe seu portfólio",
+      "description": "Inclua uma breve apresentação, o link do portfólio e o tema que você gostaria de compartilhar."
+    }
+  ],
+  "form": {
+    "title": "Mande uma mensagem",
+    "subtitle": "Conte o essencial para que a resposta chegue ao ponto certo.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Escolha um assunto",
+    "subjects": [
+      { "value": "duvida", "label": "Dúvida de desenho" },
+      { "value": "pauta", "label": "Sugestão de guia" },
+      { "value": "portfolio", "label": "Portfólio ou projeto" },
+      { "value": "correcao", "label": "Correção de conteúdo" },
+      { "value": "parceria", "label": "Proposta de parceria" },
+      { "value": "outro", "label": "Outro assunto" }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Conte sua dúvida, apresente o projeto e inclua os links necessários...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada com sucesso!"
+  },
+  "faq": {
+    "title": "Antes de enviar",
+    "items": [
+      { "q": "Posso sugerir um tutorial?", "a": "Sim. Conte qual dificuldade você encontrou, o nível de experiência e o que gostaria de conseguir ao final do guia." },
+      { "q": "Posso enviar meu portfólio?", "a": "Sim. Envie um link público e uma apresentação breve. O envio não garante publicação, mas todos os projetos são avaliados com cuidado." },
+      { "q": "O Guia aceita materiais de marcas?", "a": "Aceitamos informações para avaliação, sem garantia de cobertura. Parcerias comerciais são identificadas com clareza." },
+      { "q": "Como pedir uma correção?", "a": "Informe o link, o trecho que precisa de revisão e, quando possível, uma referência confiável para conferência." }
+    ]
+  }
+}
